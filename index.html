@@ -24,7 +24,7 @@ section{display:none}section.on{display:block}footer{text-align:center;padding:2
 <nav>
 <button onclick="show('home')">مرکزی</button><button onclick="show('tasbeeh')">تسبیح</button><button onclick="show('prayer')">نماز</button>
 <button onclick="show('fazail')">فضائل</button><button onclick="show('formats')">صیغے</button><button onclick="show('books')">کتابیں و مسائل</button>
-<button onclick="show('masjid')">مساجد</button><button onclick="show('khatm')">ختمِ درود</button><button onclick="show('quiz')">کوئز</button><button onclick="show('live')">مکہ و مدینہ</button>
+<button onclick="show('masjid')">مساجد</button><button onclick="show('khatm')">ختمِ درود</button><button onclick="show('quiz')">کوئز</button><button onclick="show('live')">مکہ و مدینہ</button><button onclick="show('azkar')">اذکار و دعا</button><button onclick="show('course')">کورس</button><button onclick="show('cert')">سرٹیفکیٹ</button>
 </nav><main>
 <section id="home" class="on">
 <div class="card center"><h2>کل مجموعہ</h2><div class="num">7,560,225</div>
@@ -72,6 +72,16 @@ section{display:none}section.on{display:block}footer{text-align:center;padding:2
 <p>مسجد الحرام اور مسجد نبوی ﷺ کی سرکاری لائیو نشریات کے لنک ایڈمن سے شامل کیے جائیں گے۔</p>
 <button onclick="window.open('https://www.youtube.com/results?search_query=makkah+live','_blank')">مکہ لائیو تلاش کریں</button>
 <button onclick="window.open('https://www.youtube.com/results?search_query=madinah+live','_blank')">مدینہ لائیو تلاش کریں</button></div></section>
+<section id="azkar"><div class="card"><h2>صبح و شام کے اذکار</h2>
+<p class="ar">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</p><p>سو مرتبہ — گناہ معاف ہوتے ہیں۔ (صحیح بخاری و مسلم)</p>
+<p class="ar">أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ</p><p>استغفار</p>
+<h2>روزانہ دعا</h2><p class="ar">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+<p>سورۃ البقرہ، آیت 201</p><p><i>عالم کی جانچ باقی</i></p></div></section>
+<section id="course"><div class="card"><h2>سات دن کا کورس</h2>
+<p>دن 1: درود شریف کی فضیلت<br>دن 2: نماز کی پابندی<br>دن 3: جمعہ کی تیاری<br>دن 4: درودِ ابراہیمی یاد کرنا<br>دن 5: صبح و شام اذکار<br>دن 6: ایصالِ ثواب<br>دن 7: مستقل عادت بنانا</p></div></section>
+<section id="cert"><div class="card center"><h2>سرٹیفکیٹ</h2>
+<p>نام لکھ کر سرٹیفکیٹ چھاپیں۔</p><input id="cname" placeholder="آپ کا نام"><br><br>
+<button onclick="cert()">سرٹیفکیٹ بنائیں</button><div id="cout"></div></div></section>
 </main><footer>درود شریف ہب — کوئٹہ، بلوچستان<br>اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ</footer>
 <script>
 function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');window.scrollTo(0,0)}
@@ -92,4 +102,5 @@ catch(e){box.innerHTML='اوقات نہیں مل سکے، انٹرنیٹ چیک 
 prayer();
 function pledgeSave(){const v=document.getElementById('pledge').value;localStorage.setItem('pledge',v);document.getElementById('pledgeOut').textContent='آپ کا وعدہ: '+v+' درود شریف۔ اللہ قبول فرمائے۔'}
 function ans(v){document.getElementById('qout').textContent=v===313?'درست جواب، ماشاء اللہ':'دوبارہ سوچیں، تلقین 313 کی ہے۔'}
+function cert(){const n=document.getElementById('cname').value||'محترم';document.getElementById('cout').innerHTML='<div class="card"><h2>سرٹیفکیٹ</h2><p>'+n+'</p><p>درود شریف کی حاضری پر اللہ پاک قبول فرمائے۔ آمین</p><button onclick="window.print()">چھاپیں</button></div>'}
 </script></body></html>
