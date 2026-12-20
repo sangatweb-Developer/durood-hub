@@ -1,2 +1,2 @@
 export default function sitemap(){const base='https://durood-hub-hw6s.vercel.app';
- return ['','/tasbeeh','/prayer','/calendar','/fazail','/formats','/books','/masjid','/khatm','/live'].map(p=>({url:base+p}))}
+ return ["", "/quran", "/tasbeeh", "/dua", "/prayer", "/calendar", "/fazail", "/formats", "/books", "/masjid", "/gallery", "/videos", "/audio", "/live", "/campaigns", "/khatm", "/leaderboard", "/community", "/learn", "/kids", "/tools", "/stats", "/how-it-works", "/about", "/contact", "/faq", "/credits", "/privacy", "/terms", "/dashboard", "/login", "/admin"].map(p=>({url:base+p}))}
